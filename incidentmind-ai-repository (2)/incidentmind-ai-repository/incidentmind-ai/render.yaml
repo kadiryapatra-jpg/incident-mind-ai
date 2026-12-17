@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: incidentmind-ai
+    runtime: docker
+    healthCheckPath: /health
+    envVars:
+      - key: GROQ_API_KEY
+        sync: false
+      - key: HINDSIGHT_API_KEY
+        sync: false
+      - key: HINDSIGHT_BASE_URL
+        value: https://api.hindsight.ai
+      - key: HINDSIGHT_BANK_ID
+        sync: false
+      - key: DEMO_TOKEN
+        generateValue: true

@@ -1,0 +1,18 @@
+[build]
+  publish = "app/static"
+
+[[edge_functions]]
+  function = "api-proxy"
+  path = "/api/*"
+
+[[edge_functions]]
+  function = "api-proxy"
+  path = "/health"
+
+[[edge_functions]]
+  function = "api-proxy"
+  path = "/docs"
+
+[[edge_functions]]
+  function = "api-proxy"
+  path = "/openapi.json"

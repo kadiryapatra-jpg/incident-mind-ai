@@ -1,0 +1,23 @@
+[
+  {
+    "interaction": 1,
+    "baseline_top": "Restart service",
+    "learned_top": "Restart service",
+    "first_attempt_success": false,
+    "prior_outcomes": 0
+  },
+  {
+    "interaction": 5,
+    "baseline_top": "Restart service",
+    "learned_top": "Repair connection leak",
+    "first_attempt_success": true,
+    "prior_outcomes": 5
+  },
+  {
+    "interaction": 20,
+    "baseline_top": "Restart service",
+    "learned_top": "Repair connection leak",
+    "first_attempt_success": true,
+    "prior_outcomes": 20
+  }
+]

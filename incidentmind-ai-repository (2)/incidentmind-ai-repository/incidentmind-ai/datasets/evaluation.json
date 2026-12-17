@@ -1,0 +1,182 @@
+[
+  {
+    "incident_id": "E-001",
+    "service": "payment-api",
+    "logs": "HTTP 503; pool active=max; connection acquire timeout; replica=1; held-out synthetic variation",
+    "root_cause": "connection pool exhaustion"
+  },
+  {
+    "incident_id": "E-002",
+    "service": "catalog-api",
+    "logs": "HTTP 504; upstream latency 30s; replica=2; held-out synthetic variation",
+    "root_cause": "upstream timeout"
+  },
+  {
+    "incident_id": "E-003",
+    "service": "worker",
+    "logs": "RSS rising; OOMKilled; replica=3; held-out synthetic variation",
+    "root_cause": "memory leak"
+  },
+  {
+    "incident_id": "E-004",
+    "service": "checkout",
+    "logs": "new release; missing ENV DATABASE_URL; replica=4; held-out synthetic variation",
+    "root_cause": "missing configuration"
+  },
+  {
+    "incident_id": "E-005",
+    "service": "gateway",
+    "logs": "DNS SERVFAIL; resolver unreachable; replica=5; held-out synthetic variation",
+    "root_cause": "DNS resolution failure"
+  },
+  {
+    "incident_id": "E-006",
+    "service": "auth",
+    "logs": "JWT rejected; signing key mismatch; replica=1; held-out synthetic variation",
+    "root_cause": "signing key mismatch"
+  },
+  {
+    "incident_id": "E-007",
+    "service": "edge",
+    "logs": "TLS certificate expired; replica=2; held-out synthetic variation",
+    "root_cause": "expired certificate"
+  },
+  {
+    "incident_id": "E-008",
+    "service": "payment-api",
+    "logs": "HTTP 503; pool active=max; connection acquire timeout; replica=3; held-out synthetic variation",
+    "root_cause": "connection pool exhaustion"
+  },
+  {
+    "incident_id": "E-009",
+    "service": "catalog-api",
+    "logs": "HTTP 504; upstream latency 30s; replica=4; held-out synthetic variation",
+    "root_cause": "upstream timeout"
+  },
+  {
+    "incident_id": "E-010",
+    "service": "worker",
+    "logs": "RSS rising; OOMKilled; replica=5; held-out synthetic variation",
+    "root_cause": "memory leak"
+  },
+  {
+    "incident_id": "E-011",
+    "service": "checkout",
+    "logs": "new release; missing ENV DATABASE_URL; replica=1; held-out synthetic variation",
+    "root_cause": "missing configuration"
+  },
+  {
+    "incident_id": "E-012",
+    "service": "gateway",
+    "logs": "DNS SERVFAIL; resolver unreachable; replica=2; held-out synthetic variation",
+    "root_cause": "DNS resolution failure"
+  },
+  {
+    "incident_id": "E-013",
+    "service": "auth",
+    "logs": "JWT rejected; signing key mismatch; replica=3; held-out synthetic variation",
+    "root_cause": "signing key mismatch"
+  },
+  {
+    "incident_id": "E-014",
+    "service": "edge",
+    "logs": "TLS certificate expired; replica=4; held-out synthetic variation",
+    "root_cause": "expired certificate"
+  },
+  {
+    "incident_id": "E-015",
+    "service": "payment-api",
+    "logs": "HTTP 503; pool active=max; connection acquire timeout; replica=5; held-out synthetic variation",
+    "root_cause": "connection pool exhaustion"
+  },
+  {
+    "incident_id": "E-016",
+    "service": "catalog-api",
+    "logs": "HTTP 504; upstream latency 30s; replica=1; held-out synthetic variation",
+    "root_cause": "upstream timeout"
+  },
+  {
+    "incident_id": "E-017",
+    "service": "worker",
+    "logs": "RSS rising; OOMKilled; replica=2; held-out synthetic variation",
+    "root_cause": "memory leak"
+  },
+  {
+    "incident_id": "E-018",
+    "service": "checkout",
+    "logs": "new release; missing ENV DATABASE_URL; replica=3; held-out synthetic variation",
+    "root_cause": "missing configuration"
+  },
+  {
+    "incident_id": "E-019",
+    "service": "gateway",
+    "logs": "DNS SERVFAIL; resolver unreachable; replica=4; held-out synthetic variation",
+    "root_cause": "DNS resolution failure"
+  },
+  {
+    "incident_id": "E-020",
+    "service": "auth",
+    "logs": "JWT rejected; signing key mismatch; replica=5; held-out synthetic variation",
+    "root_cause": "signing key mismatch"
+  },
+  {
+    "incident_id": "E-021",
+    "service": "edge",
+    "logs": "TLS certificate expired; replica=1; held-out synthetic variation",
+    "root_cause": "expired certificate"
+  },
+  {
+    "incident_id": "E-022",
+    "service": "payment-api",
+    "logs": "HTTP 503; pool active=max; connection acquire timeout; replica=2; held-out synthetic variation",
+    "root_cause": "connection pool exhaustion"
+  },
+  {
+    "incident_id": "E-023",
+    "service": "catalog-api",
+    "logs": "HTTP 504; upstream latency 30s; replica=3; held-out synthetic variation",
+    "root_cause": "upstream timeout"
+  },
+  {
+    "incident_id": "E-024",
+    "service": "worker",
+    "logs": "RSS rising; OOMKilled; replica=4; held-out synthetic variation",
+    "root_cause": "memory leak"
+  },
+  {
+    "incident_id": "E-025",
+    "service": "checkout",
+    "logs": "new release; missing ENV DATABASE_URL; replica=5; held-out synthetic variation",
+    "root_cause": "missing configuration"
+  },
+  {
+    "incident_id": "E-026",
+    "service": "gateway",
+    "logs": "DNS SERVFAIL; resolver unreachable; replica=1; held-out synthetic variation",
+    "root_cause": "DNS resolution failure"
+  },
+  {
+    "incident_id": "E-027",
+    "service": "auth",
+    "logs": "JWT rejected; signing key mismatch; replica=2; held-out synthetic variation",
+    "root_cause": "signing key mismatch"
+  },
+  {
+    "incident_id": "E-028",
+    "service": "edge",
+    "logs": "TLS certificate expired; replica=3; held-out synthetic variation",
+    "root_cause": "expired certificate"
+  },
+  {
+    "incident_id": "E-029",
+    "service": "payment-api",
+    "logs": "HTTP 503; pool active=max; connection acquire timeout; replica=4; held-out synthetic variation",
+    "root_cause": "connection pool exhaustion"
+  },
+  {
+    "incident_id": "E-030",
+    "service": "catalog-api",
+    "logs": "HTTP 504; upstream latency 30s; replica=5; held-out synthetic variation",
+    "root_cause": "upstream timeout"
+  }
+]
